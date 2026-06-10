@@ -4,9 +4,9 @@ Collaborated within a multidisciplinary team of 10 students on the conceptual de
 
 Contributed to the design of the Video Transmission Unit (VTU) and was responsible for the payload data downlink architecture. Specifically:
 
-• Designed a hybrid VTU combining X-band RF and 1550 nm Free Space Optical (FSO) communication links.
-• Performed trade-off analyses and selected space-qualified COTS communication hardware under SWaP constraints.
-• Developed Python tools to calculate RF and optical link budgets.
-• Conducted worst-case simulations, validating positive link margins.
-• Ensured compatibility with the Svalbard RF and Helmos Optical ground stations.
-• Collaborated with subsystem teams to support overall spacecraft integration and mission requirements.
+- Designed a hybrid VTU combining X-band RF and 1550 nm Free Space Optical (FSO) communication links.
+- Performed trade-off analyses and selected space-qualified COTS communication hardware under SWaP constraints.
+- Developed Python tools to calculate RF and optical link budgets.
+- Conducted worst-case simulations, validating positive link margins.
+- Ensured compatibility with the Svalbard RF and Helmos Optical ground stations.
+- Collaborated with subsystem teams to support overall spacecraft integration and mission requirements.
